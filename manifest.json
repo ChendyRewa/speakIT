@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "SpeakIT",
+    "version": "1.0",
+    "description": "A Chrome extension that converts text to speech.",  
+    "permissions": [
+        "tts",
+        "contextMenus"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    }
+}
